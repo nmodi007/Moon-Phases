@@ -1,0 +1,74 @@
+# -------------------------
+# Python project .gitignore
+# For Moon-phases development
+# -------------------------
+
+# === Virtual Environments ===
+# Ignore local virtual environment folders
+.venv/
+venv/
+env/
+
+# === Python Bytecode ===
+# Compiled Python files and cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === VS Code Settings ===
+# Local workspace settings should not be committed
+.vscode/
+
+# === OS-specific files ===
+# macOS Finder data, Linux temp files, Windows junk files
+.DS_Store
+Thumbs.db
+
+# === Test / Coverage Output ===
+# If you add pytest or coverage later, these directories appear
+htmlcov/
+.coverage
+.coverage.*
+.cache/
+pytest_cache/
+
+# === Build / Distribution Artifacts ===
+# Created when packaging Python projects
+build/
+dist/
+*.egg-info/
+
+# === Logs ===
+# General log files
+*.log
+
+# === Jupyter Notebooks (if you ever use them) ===
+.ipynb_checkpoints/
+
+# === Environment / Secrets Files ===
+# Safety: ignore .env with API keys or config values
+.env
+.env.*
+
+# === Tool-specific ===
+# MyPy cache
+.mypy_cache/
+
+# Pyre type checker
+.pyre/
+
+# Pytype
+.pytype/
+
+# Pylint cache
+.pylint.d/
+
+# === Editor Swap/Backup Files ===
+*.swp
+*.swo
+*~
+
+# -------------------------
+# End of .gitignore
+# -------------------------

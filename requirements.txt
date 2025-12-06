@@ -1,0 +1,48 @@
+# -----------------------------------------
+# requirements.txt — Moon-phases project
+# Modern Python tooling + utilities
+# -----------------------------------------
+
+# === Linting & Static Analysis ===
+
+ruff==0.6.2
+# Ruff: ultra-fast linter + formatter + import sorter.
+# Replaces flake8, isort, pydocstyle, and parts of pylint.
+# You can run: ruff check .   and   ruff format .
+
+mypy==1.11.1
+# MyPy: optional static type checking for Python.
+# Great when you want to keep your moon calculations sane.
+
+
+# === Code Formatting ===
+
+black==24.4.2
+# Black: opinionated, guaranteed-consistent Python formatter.
+# Run: black .    to auto-format your whole project.
+
+
+# === Development Tools ===
+
+pytest==8.3.2
+# Pytest: clean, powerful test framework.
+# When you start validating your moon phase math, this is your buddy.
+
+pytest-cov==5.0.0
+# Pytest coverage plugin: tells you how much of your code is tested.
+
+ipython==8.27.0
+# IPython: improved interactive shell. Great for quick experiments.
+
+
+# === Project Dependencies ===
+# Add actual runtime packages here as the project evolves.
+# e.g. numpy, pandas, astronomy libs, etc.
+#
+# Example (uncomment if needed):
+# numpy==2.1.1
+
+
+# -----------------------------------------
+# End of requirements.txt
+# -----------------------------------------
